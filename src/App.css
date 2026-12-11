@@ -1,0 +1,11 @@
+.movie-details {
+  color: white;
+  padding: 30px;
+  background-color: #141414;
+  min-height: 100vh;
+}
+
+.movie-details img {
+  width: 250px;
+  border-radius: 12px;
+}
