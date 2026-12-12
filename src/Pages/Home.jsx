@@ -31,7 +31,7 @@ function Home() {
         />
       </div>
 
-      <h1>Discover Movies</h1>
+      <h1>Discover Your Favourite Movies</h1>
       <p>Explore your favourite movies and discover something new.</p>
 
       <div className="movies-container">
